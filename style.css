@@ -1,0 +1,285 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    font-family: "Poppins", serif;
+}
+
+body {
+    background-color: #222831;
+}
+
+header {
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-start;
+    margin: 0 auto;
+    max-width: 1200px;
+}
+
+.navigation ul {
+    display: flex;
+    list-style-type: none;
+    gap: 2rem;
+}
+
+.navigation a {
+    text-decoration: none;
+    color: #fcf6f6;
+}
+
+.navigation a:hover {
+    color: #1bdfbe;
+}
+
+hr {
+    opacity: 10%;
+}
+
+.hero {
+    display: flex;
+    justify-content: initial;
+    align-items: center;
+    margin: 10rem auto;
+    max-width: 1200px;
+}
+
+.arrow {
+    position: absolute;
+    transform: translateX(-5.5rem) translateY(7.5rem);
+}
+
+.herosub {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.name {
+    font-size: 3rem;
+    color: #eeeeee;
+}
+
+.title {
+    font-size: 4rem;
+    color: #00adb5;
+}
+
+.AboutMe {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 4rem;
+    margin: 5rem auto;
+    max-width: 1200px;
+    padding: 0 2rem;
+}
+
+.aboutMeimg {
+    width: 300px;
+    flex-shrink: 0;
+}
+
+.textcontainer {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    max-width: 600px;
+}
+
+.texttitle {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 2rem;
+}
+
+.aboutName {
+    font-size: 2.5rem;
+    color: #eeeeee;
+}
+
+.aboutTitel {
+    font-size: 2.5rem;
+    color: #00adb5;
+}
+
+.light {
+    width: 2rem;
+}
+
+.aboutMePar {
+    color: #cccccc;
+    font-size: 0.95rem;
+    line-height: 1.8;
+    font-weight: 400;
+}
+
+.works {
+    background-image: url("assets/assets/svg/background.svg");
+    padding: 10rem 10rem;
+    margin: 10rem 0rem;
+}
+
+.workContainer {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: left;
+    margin: 5rem auto;
+    max-width: 1200px;
+}
+
+.projectTitel {
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    gap: 5px;
+    font-size: 2rem;
+}
+
+.works ul {
+    display: flex;
+    list-style-type: none;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.works li {
+    border-radius: 16px;
+    background-color: rgba(57, 62, 70, 0.5);
+    backdrop-filter: blur(4px);
+    padding: 1rem 4rem;
+}
+
+.works li img {
+    width: 200px;
+    height: 200px;
+    object-fit: contain;
+    transition: transform 0.2s;
+}
+
+.works li:hover {
+    transform: scale(1.05);
+}
+
+.ContactContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    margin: 5rem auto;
+    max-width: 1200px;
+}
+
+.contacTitel {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 10px;
+    font-size: 2rem;
+}
+
+/* ✅ تم تصحيح الاسم من conatct إلى contact */
+.contact {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5rem;
+}
+
+.emailAndPhone {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    color: #eeeeee;
+}
+
+.emailAndPhone img {
+    width: 30px;
+    height: 30px;
+}
+.mmdd{
+    color: #eeeeee;
+    padding: 2rem;
+    text-align: center;
+}
+   .mivo{
+    display: flex;
+    color: rgb(250, 248, 246);
+    text-align: left;
+   }
+ 
+    @media (max-width: 1023px) {
+        header {
+          margin-left: 1rem;
+          margin-right: 1rem;
+        }
+        .hero {
+          flex-direction: column;
+          align-items: center;
+          gap: 2rem;
+        }
+        .heroImg {
+          width: 400px;
+        }
+        .name,
+        .title {
+          font-size: 2rem;
+        }
+        .arrow {
+          display: none;
+        }
+        .aboutMe {
+          flex-direction: column-reverse;
+          align-items: center;
+          gap: 2rem;
+        }
+        .textContainer {
+          align-items: center;
+          margin: 0rem 5rem;
+          gap: 1rem;
+        }
+        .aboutName,
+        .aboutTitle {
+          font-size: 2rem;
+        }
+        .light {
+          width: 60px;
+        }
+        .aboutMeImg {
+          width: 400px;
+        }
+        .works {
+          padding: 0;
+        }
+        .worksContainer {
+          padding: 5rem 0rem;
+          gap: 3rem;
+        }
+        .projectTitle {
+          margin-left: 1rem;
+        }
+        .works ul {
+          flex-direction: column;
+          gap: 1rem;
+        }
+        .contactContainer {
+          margin: 10rem 5rem;
+          gap: 2rem;
+        }
+        .contact {
+          flex-direction: column;
+          gap: 1rem;
+          margin-right: 0;
+        }
+      }
+  
+    
+   
